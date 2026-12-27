@@ -9,6 +9,16 @@
     <link rel="icon" href="/favicon-32.png" sizes="32x32" />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- Cloudflare Web Analytics, only on the website, not in the desktop app -->
+    <script>
+      if (location.hostname.endsWith("jeroenjanssens.com")) {
+        const s = document.createElement("script");
+        s.defer = true;
+        s.src = "https://static.cloudflareinsights.com/beacon.min.js";
+        s.dataset.cfBeacon = '{"token": "dd1db00dcad3481a9186ee5748cbbcb4"}';
+        document.head.appendChild(s);
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
